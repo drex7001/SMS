@@ -74,4 +74,15 @@ public class PhoneUtils {
         if (number == null) return "";
         return number.replaceAll("[^0-9+]", "");
     }
+
+    /**
+     * Whether a sender can receive a reply: a phone number, not an alphanumeric sender ID such as
+     * "BANK" or a short code under 5 digits.
+     */
+    public static boolean isReplyable(String sender) {
+        if (sender == null) return false;
+        String s = sender.trim();
+        if (!s.matches("\\+?[0-9 ()\\-]+")) return false;
+        return normalizeNumber(s).replace("+", "").length() >= 5;
+    }
 }

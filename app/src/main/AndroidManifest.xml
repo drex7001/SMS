@@ -153,6 +153,11 @@
             </intent-filter>
         </receiver>
 
+        <!-- Notification buttons: copy code, reply, mark as read. Only our own PendingIntents reach it. -->
+        <receiver
+            android:name=".receiver.NotificationActionReceiver"
+            android:exported="false" />
+
         <!-- ══════════════════════════════════════════ -->
         <!-- Services                                    -->
         <!-- ══════════════════════════════════════════ -->

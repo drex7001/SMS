@@ -16,6 +16,13 @@ A minimal, battery-efficient Android SMS replacement app with API message forwar
 - Compose new messages with contact autocomplete
 - Quick-reply via system call screen (`RESPOND_VIA_MESSAGE`)
 
+### Smart message text
+
+- Links (with or without `https://`), e-mail addresses and phone numbers are tappable; a phone number offers call / message / add to contacts / copy
+- **One-time codes** are spotted and shown with a one-tap *Copy* button under the bubble (tapping the bold code in the text copies it too); copied as sensitive, so Android 13+ hides it in the clipboard preview
+- Long-press a message: copy code, copy text, select part of the text, copy a link, forward, share, delete
+- Notification buttons: **Copy code** (without opening the app), **Reply** inline (for phone-number senders) and **Mark as read**
+
 ### API Integration
 
 - Every incoming SMS is POSTed to a configurable endpoint
